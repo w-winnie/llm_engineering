@@ -4,7 +4,7 @@ from modal import App, Image
 # Setup
 
 app = modal.App("hello")
-image = Image.debian_slim().pip_install("requests")
+image = Image.debian_slim("3.10").pip_install("requests")
 
 # Hello!
 

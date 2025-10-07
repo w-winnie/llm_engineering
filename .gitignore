@@ -180,5 +180,17 @@ products_vectorstore/
 **/report.txt
 
 # ignore optimized C++ code from being checked into repo
+
+
 week4/optimized
 week4/simple
+.env
+.modal.toml
+*.npy
+*.mp3
+*.jsonl
+*.csv
+*.json
+*.exe
+*.cpp
+*.html

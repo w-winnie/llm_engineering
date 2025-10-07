@@ -2,7 +2,7 @@ from typing import Optional
 from transformers import AutoTokenizer
 import re
 
-BASE_MODEL = "meta-llama/Meta-Llama-3.1-8B"
+BASE_MODEL = "meta-llama/Meta-Llama-3.1-8B" #tokens crafted to this size
 
 MIN_TOKENS = 150 # Any less than this, and we don't have enough useful content
 MAX_TOKENS = 160 # Truncate after this many tokens. Then after adding in prompt text, we will get to around 180 tokens
@@ -33,7 +33,7 @@ class Item:
         self.price = price
         self.parse(data)
 
-    def scrub_details(self):
+    def scrub_details(self): #remove useless text like REMOVALS
         """
         Clean up the details string by removing common text that doesn't add value
         """
@@ -42,7 +42,7 @@ class Item:
             details = details.replace(remove, "")
         return details
 
-    def scrub(self, stuff):
+    def scrub(self, stuff): #string clean up, part ids removal
         """
         Clean up the provided text by removing unnecessary characters and whitespace
         Also remove words that are 7+ chars and contain numbers, as these are likely irrelevant product numbers
@@ -53,7 +53,7 @@ class Item:
         select = [word for word in words if len(word)<7 or not any(char.isdigit() for char in word)]
         return " ".join(select)
     
-    def parse(self, data):
+    def parse(self, data): 
         """
         Parse this datapoint and if it fits within the allowed Token range,
         then set include to True
@@ -85,7 +85,7 @@ class Item:
         self.prompt += f"{self.PREFIX}{str(round(self.price))}.00"
         self.token_count = len(self.tokenizer.encode(self.prompt, add_special_tokens=False))
 
-    def test_prompt(self):
+    def test_prompt(self): #no answer
         """
         Return a prompt suitable for testing, with the actual price removed
         """

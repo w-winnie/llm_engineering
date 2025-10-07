@@ -16,5 +16,23 @@
     },
     "estimate": 930.8824204895075,
     "discount": 225.88242048950747
+  },
+  {
+    "deal": {
+      "product_description": "The TCL Q6-Series 65Q651G is a 65\" 4K HDR QLED UHD Smart TV that brings entertainment to a new level with its stunning HDR10+, HLG, and HDR capabilities. Compatible with Google TV, it allows for interaction with Amazon Alexa and Google Assistant. This model includes Google Chromecast built-in and features 3 HDMI ports for versatile connectivity options. Enjoy a captivating viewing experience with rich colors and sharp details, making it perfect for movie nights or gaming sessions.",
+      "price": 348.0,
+      "url": "https://www.dealnews.com/products/TCL/TCL-Q6-Series-65-Q651-G-65-4-K-HDR-QLED-UHD-Smart-TV/484419.html?iref=rss-f1912"
+    },
+    "estimate": 671.7132117251293,
+    "discount": 323.7132117251293
+  },
+  {
+    "deal": {
+      "product_description": "The EF ECOFLOW DELTA 2 Max Power Station is a robust energy solution with a powerful 1800W output, ideal for outdoor activities or emergency power needs. Equipped with multiple charging ports, it allows you to power devices from smartphones to larger appliances with ease. The station is compact and portable, making it convenient for travel and outdoor adventures. Its capacity ensures reliable performance for all your charging needs on the go.",
+      "price": 346.0,
+      "url": "https://www.dealnews.com/EF-ECOFLOW-DELTA-2-Max-1800-W-Power-Station-for-346-free-shipping/21773827.html?iref=rss-c142"
+    },
+    "estimate": 787.7850839615006,
+    "discount": 441.7850839615006
   }
 ]

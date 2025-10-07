@@ -27,15 +27,16 @@ class FrontierAgent(Agent):
         And setting up the vector encoding model
         """
         self.log("Initializing Frontier Agent")
-        deepseek_api_key = os.getenv("DEEPSEEK_API_KEY")
-        if deepseek_api_key:
-            self.client = OpenAI(api_key=deepseek_api_key, base_url="https://api.deepseek.com")
-            self.MODEL = "deepseek-chat"
-            self.log("Frontier Agent is set up with DeepSeek")
-        else:
-            self.client = OpenAI()
-            self.MODEL = "gpt-4o-mini"
-            self.log("Frontier Agent is setting up with OpenAI")
+        # deepseek_api_key = os.getenv("DEEPSEEK_API_KEY")
+        # if deepseek_api_key:
+        #     self.client = OpenAI(api_key=deepseek_api_key, base_url="https://api.deepseek.com")
+        #     self.MODEL = "deepseek-chat"
+        #     self.log("Frontier Agent is set up with DeepSeek")
+        # else:
+        openai_api_key = os.getenv('OPENAI_API_KEY')
+        self.client = OpenAI()
+        self.MODEL = "gpt-4o-mini"
+        self.log("Frontier Agent is setting up with OpenAI")
         self.collection = collection
         self.model = SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')
         self.log("Frontier Agent is ready")
